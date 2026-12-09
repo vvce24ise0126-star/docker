@@ -16,8 +16,8 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-               bat 'C:\\Users\\Kushal H J\\AppData\\Local\\Programs\\Python\\Python312\\python.exe'
-            }
+               bat '"C:\\Users\\Kushal H J\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" commands.py'
+           }
         }
 
         stage('3. Build & Tag Docker Image') {
